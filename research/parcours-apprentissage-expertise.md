@@ -28,3 +28,25 @@ La génération assistée par IA est facultative. Un brouillon local déterminis
 Le marquage d'un sujet comme travaillé renseigne la progression, mais ne prouve pas à lui seul la maîtrise. La validation des compétences exige des critères et des exercices appropriés ; l'efficacité pédagogique reste à évaluer. Le rapprochement avec Knowledge Service, Curator et MCPMN constitue une perspective et non une intégration attestée.
 
 Source : README du plugin SGA Expertise, version publique adaptée. Aucun corpus personnel ni code privé n'est diffusé.
+
+## Architecture cible et responsabilités
+
+```mermaid
+flowchart LR
+  K[Corpus de connaissances] --> L[Provider local]
+  L --> E[Cockpit Expertise]
+  E --> P[Parcours et progression]
+  S[Knowledge Service] -. provider envisagé .-> E
+  C[Knowledge Curator] -. organisation envisagée .-> K
+  M[MCPMN] -. méthodes pédagogiques .-> P
+```
+
+La documentation technique d'Expertise décrit un cockpit local et prévoit une abstraction de fournisseur pour conserver l'interface indépendante d'un backend. Le fournisseur local doit préserver l'autonomie dans Obsidian ; un fournisseur Knowledge Service est envisagé ultérieurement. L'orchestration générique, la recherche web et le stockage serveur ne sont pas des responsabilités du plugin. L'appel direct historique à un service d'IA ne constitue pas l'architecture cible.
+
+## Exemple pédagogique fictif
+
+Pour apprendre une méthode de sauvegarde, distinguer compréhension du principe, mise en pratique et capacité à restaurer un fichier. Une note peut contenir une explication et un exercice ; la preuve de maîtrise nécessite une restitution ou une réalisation observable, pas seulement le statut « travaillé ».
+
+La documentation ne démontre pas encore une évaluation adaptative intégrée ni l'efficacité du dispositif auprès d'apprenants externes.
+
+Source complémentaire : état technique SGA Expertise Cockpit, octobre 2026.
