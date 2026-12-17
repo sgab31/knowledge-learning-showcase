@@ -24,3 +24,7 @@ The connections between these components are prospective. / Les connexions entre
 
 
 [Portfolio](https://github.com/sgab31) · [Original bilingual documentation](https://github.com/sgab31/sgab31/blob/main/projects/knowledge-learning.md)
+
+## Research and design notes / Recherche et conception
+
+- [De la connaissance à l’apprentissage](research/parcours-apprentissage-expertise.md) (FR)
