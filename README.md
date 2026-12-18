@@ -28,3 +28,9 @@ The connections between these components are prospective. / Les connexions entre
 ## Research and design notes / Recherche et conception
 
 - [De la connaissance à l’apprentissage](research/parcours-apprentissage-expertise.md) (FR)
+
+## Source excerpts / Extraits de code
+
+- [Sélection déterministe des règles de métadonnées](examples/metadata-path-rules/) — extrait réel, documenté, cinq tests ciblés exécutés (FR).
+
+- [Métadonnées portables : règles, normalisation et diagnostics](research/metadonnees-portables.md) (FR).
